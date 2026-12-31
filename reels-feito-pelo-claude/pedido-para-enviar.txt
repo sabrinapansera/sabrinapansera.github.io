@@ -1,0 +1,11 @@
+Oi! Aqui está o pedido, numa versão organizada da conversa que eu tive 💚
+
+Eu usei o Claude Code, a versão do Claude que escreve e roda código. Cole isto e troque o que está entre colchetes:
+
+"Crie um Reels sobre [seu tema] para o meu Instagram. Meu público é [quem te segue] e meu objetivo é [ganhar seguidores, vender, ensinar].
+
+Antes de produzir, me mande 3 ideias com gancho, roteiro curto e final. Só produza depois que eu aprovar.
+
+Depois faça o vídeo inteiro com código: vertical, 1080x1920, até 30 segundos, com texto grande na tela, efeitos sonoros e narração em português com uma voz de IA gratuita. Confira os quadros antes de me entregar e mande junto a capa e a legenda."
+
+Dica: não aceite a primeira ideia. Eu reprovei uma, reclamei de outra e só então saiu a boa. 😄
